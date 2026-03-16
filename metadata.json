@@ -1,0 +1,8 @@
+{
+  "name": "VisionGate Audit",
+  "description": "بوابتك الذكية للتدقيق الجمركي وتقييم السيارات - Smart Customs Audit and Car Valuation Gateway",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
